@@ -1,1 +1,82 @@
 
+
+{
+  "schemaVersion": 1,
+  "catalogueName": "SONIC Theme Catalogue",
+  "themes": [
+    {
+      "id": "sonic-liquid-glass",
+      "name": "Liquid Glass",
+      "description": "Premium transparent Apple-inspired glass theme",
+      "version": 1,
+      "author": "SONIC",
+      "theme": {
+        "mode": "dark",
+        "background": "#080B12",
+        "accentColor": "#8EDBFF",
+        "textColor": "#FFFFFF",
+        "glass": {
+          "enabled": true,
+          "opacity": 0.22,
+          "blur": 18,
+          "borderOpacity": 0.35,
+          "cornerRadius": 28
+        },
+        "dialPad": {
+          "background": {
+            "type": "color",
+            "color": "#080B12",
+            "imageUrl": null,
+            "blur": 12,
+            "opacity": 0.85
+          },
+          "buttons": {
+            "backgroundColor": "#263747",
+            "textColor": "#FFFFFF",
+            "opacity": 0.55,
+            "cornerRadius": 50
+          },
+          "callButtonColor": "#35D68A",
+          "deleteButtonColor": "#FF5B65"
+        }
+      }
+    },
+    {
+      "id": "sonic-amoled",
+      "name": "AMOLED Black",
+      "description": "Minimal pure black theme",
+      "version": 1,
+      "author": "SONIC",
+      "theme": {
+        "mode": "dark",
+        "background": "#000000",
+        "accentColor": "#00D5FF",
+        "textColor": "#FFFFFF",
+        "glass": {
+          "enabled": true,
+          "opacity": 0.12,
+          "blur": 8,
+          "borderOpacity": 0.2,
+          "cornerRadius": 24
+        },
+        "dialPad": {
+          "background": {
+            "type": "color",
+            "color": "#000000",
+            "imageUrl": null,
+            "blur": 0,
+            "opacity": 1
+          },
+          "buttons": {
+            "backgroundColor": "#171717",
+            "textColor": "#FFFFFF",
+            "opacity": 1,
+            "cornerRadius": 50
+          },
+          "callButtonColor": "#00C878",
+          "deleteButtonColor": "#FF4545"
+        }
+      }
+    }
+  ]
+}
